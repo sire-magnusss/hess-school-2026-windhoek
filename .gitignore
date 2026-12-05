@@ -1,0 +1,10 @@
+# Regenerable analysis products written by the notebooks
+*.fits.gz
+*.fits
+*.fits_covariance.dat
+pha_obs*
+SpectrumDatasets.yaml
+# Local data symlink
+gammapy-data
+*.fit.gz
+.ipynb_checkpoints/
